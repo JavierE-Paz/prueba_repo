@@ -1,3 +1,7 @@
+#Autor: Javier 
+# 5 de agosto
+
+
 flag = True 
 notas = []
 
@@ -18,6 +22,8 @@ while flag == True:
         flag = False
     else:
         print("valor fuera de rango")
+
+
 
 
 
